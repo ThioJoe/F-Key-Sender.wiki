@@ -23,6 +23,11 @@ Each Unicode character is assigned a unique number called a code point. These co
 - U+03A9 represents the Greek capital letter "Ω" (Omega)
 - U+1F600 represents the "Grinning Face" emoji 😀
 
+Fun fact: In windows you can use Alt + Numpad keys to enter Unicode characters manually:
+  - For example: Hold `Alt` and type `0160` with the numpad, and it will type out a "non-breaking space", which looks like a space but isn't!
+  - Note: You have to use the decimal version of the codepoint. `0160` is the decimal version of the code point while `U+00A0` is the typical hex representation
+  - Also keep in mind that you have to actually type `0160` and not just `160`, since apparently then Windows thinks it's a different set of characters and it prints something different. So for Unicode presumably you need to use a minimum of 4 characters, padding them with zeros as necessary.
+
 ## Complex Unicode Characters Using "ZWJ" And Modifiers
  - Some characters, particularly certain emojis, are composed of multiple code points joined together using a special character called a "Zero-Width Joiner" (ZWJ), represented by the hex code 0x200D.
    - Here is a [larger list](https://www.unicode.org/emoji/charts/emoji-zwj-sequences.html) of examples, though still not exhaustive
