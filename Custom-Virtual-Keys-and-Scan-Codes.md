@@ -10,6 +10,7 @@
 # What Are Virtual Key codes vs Scan Codes
 * Scan codes are the raw values sent from the keyboard. They may represent different intended keys/letters/buttons depending on the keyboard itself, such as the country and language for which it was made. Changing the language on your computer will not change the scan codes sent from your keyboard, but it will change the "resulting" value that Windows prints.
 * Virtual key codes are basically codes that represent the "resulting" keypress. It is the identity of the keypress after Windows has 'translated' it from the hardware scan code to the corresponding key for the OS's current language.
+* Sending via a Scan Code is closer to simulating actual hardware input
 
 # Tips for using VK Codes
 * As far as I'm aware, when using `VK Code` mode, the code should only ever be two characters max (the 0x doesn't count, that just identifies it as a hex value)
