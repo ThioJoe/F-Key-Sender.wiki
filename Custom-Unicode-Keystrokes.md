@@ -1,4 +1,4 @@
-## Question: "Unicode? What does that have to do with keyboard keys? 🤔"
+# Question: "Unicode? What does that have to do with keyboard keys? 🤔"
 
 ### Answer:
 * Yes, the Windows API also allow you to specify Unicode "Code Points" (hex codes basically) to send Unicode Characters as if they were text input
@@ -6,8 +6,16 @@
 ### Technical Answer:
    * Specifically, the [KEYBDINPUT](https://learn.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-keybdinput) data type, used with the [SendInput](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput) function, has a flag to pass in Unicode code points
 
+# Why Might This Be Useful?
+* I don't really know, I just saw it was supported by the Windows API so I added the functionality to the app
+* Possible ideas:
+  * You want to enter Unicode characters into something that won't allow you to paste them, but would let you type them (like if you had a foreign keyboard that had character on it)
+  * Testing input of foreign characters if you have an app that takes keyboard input
+  * Testing out complex / combined emojis (read below for more info)
 
-## How Unicode Codepoints Work
+---
+
+# How Unicode Codepoints Work
 
 Each Unicode character is assigned a unique number called a code point. These code points are typically represented in hexadecimal format, prefixed with "U+". For example:
 
@@ -30,7 +38,7 @@ Each Unicode character is assigned a unique number called a code point. These co
      - `U+1F3FB` (Light skin modifier - Technically called `Emoji Modifier Fitzpatrick Type-1-2`, referring to the [Fitzpatrick skin tone scale](https://en.wikipedia.org/wiki/Fitzpatrick_scale)
 
 
-# Using Unicode Codepoints in the App
+# 📝 Using Unicode Codepoints in the App
 
  - For typical usage, enter the Unicode code point in one of the following formats:
    - With "U+" prefix: `U+1F600` (It is OK if the `U+` part is in the text box, it will be automatically be removed/ignored)
