@@ -13,7 +13,20 @@ Each Unicode character is assigned a unique number called a code point. These co
 - U+03A9 represents the Greek capital letter "Ω" (Omega)
 - U+1F600 represents the "Grinning Face" emoji 😀
 
-Some characters, particularly certain emojis, are composed of multiple code points joined together using a special character called a "Zero-Width Joiner" (ZWJ), represented by the hex code 0x200D. More examples of this later.
+## Complex Unicode Characters Using "ZWJ" And Modifiers
+ - Some characters, particularly certain emojis, are composed of multiple code points joined together using a special character called a "Zero-Width Joiner" (ZWJ), represented by the hex code 0x200D.
+   - Here is a [larger list](https://www.unicode.org/emoji/charts/emoji-zwj-sequences.html) of examples, though still not exhaustive
+- In other cases, emojis may use a single "modifier" character, instead of a ZWJ code point plus additional code points.
+ - ZWJ example: The  "head shaking horizontally" emoji ( 🙂‍↔️ ) is actually a string of _four_ code points of other Unicode symbols:
+     - `U+1F642` (Slightly Smiling Face 🙂)
+     - `U+200D`  (Zero Width Joiner)
+     - `U+2194`  (Left Right Arrow ↔)
+     - `U+FE0F`	 (Variation Selector 16)
+ 
+ - Modifier Example: The "light skin tone handshake" emoji (🤝🏻) consists of:
+     - `U+1F91D` (Regular "handshake" emoji 🤝) 
+     - `U+1F3FB` (Light skin modifier - Technically called `Emoji Modifier Fitzpatrick Type-1-2`, referring to the [Fitzpatrick skin tone scale](https://en.wikipedia.org/wiki/Fitzpatrick_scale)
+
 
 # Using Unicode Codepoints in the App
 
