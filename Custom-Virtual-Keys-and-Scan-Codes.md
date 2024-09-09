@@ -16,4 +16,4 @@
 
 ## Tips for using Scan Codes
 * Scan codes are mostly 1-Byte (2 characters, again ignoring the 0x), but some of them are "extended" scan codes which are two bytes and begin with `E0`.
-* The app supports both regular and extended scan codes, so 
+* The app supports both regular and extended scan codes
