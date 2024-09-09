@@ -28,7 +28,7 @@ Some characters, particularly certain emojis, are composed of multiple code poin
       - By keeping the `U+` prefix for each. Either of these would work:
          - `U+1F468 U+200D U+1F33E`
          - `U+1F468U+200DU+1F33E`
- - If you don't separate the codepoints by spaces or `U+`, it should still work if ALL codepoints are of the same length
+ - Edge Cases: If you don't separate the codepoints by spaces or `U+`, it _should_ still work if ALL codepoints are of the same length
       - Example: Notice with `1F468 200D 1F33E`, the ZWJ (`200D`) is only 4 characters, while the others are 5
          - Combining them as-is would NOT work: `1F468200D1F33E` (The app can't figure out where one code starts and another ends)
          - But adding a leading 0 to the ZWJ (so `200D`) to make them all 5 characters, _then_ combining, SHOULD work: `1F4680200D1F33E`
